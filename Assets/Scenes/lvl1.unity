@@ -553,7 +553,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Playground.Movement.Jump
   rigidbody2D: {fileID: 0}
   key: 1
-  jumpStrength: 22
+  jumpStrength: 30
   groundTag: Ground
   checkGround: 1
 --- !u!61 &651645998
@@ -590,17 +590,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.03166771, y: -0.033918023}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
-    newSize: {x: 1, y: 1}
+    oldSize: {x: 4.52, y: 5.03}
+    newSize: {x: 4.52, y: 5.03}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 5.322501, y: 5.4355555}
   m_EdgeRadius: 0
 --- !u!50 &651645999
 Rigidbody2D:
@@ -678,12 +678,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0, g: 0, b: 1, a: 1}
+  m_Sprite: {fileID: 1055535243610758605, guid: 476bc3cbe0101a943968e664f6bdf018, type: 3}
+  m_Color: {r: 0.9198113, g: 0.9198113, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 4.52, y: 5.03}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -697,13 +697,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 651645996}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.39474386, w: -0.91879123}
-  m_LocalPosition: {x: 5.9, y: 1.69, z: 0}
-  m_LocalScale: {x: -1.83, y: 1.7855796, z: 2.5645}
+  m_LocalRotation: {x: -0, y: -0, z: -0.004833839, w: -0.9999883}
+  m_LocalPosition: {x: -4.0053, y: 7.0688, z: 0}
+  m_LocalScale: {x: -0.75045615, y: 0.7322399, z: 1.0516639}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.554}
 --- !u!114 &651646002
 MonoBehaviour:
   m_ObjectHideFlags: 0
