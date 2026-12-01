@@ -16,6 +16,6 @@ public class ResetTheGame : MonoBehaviour
     }
     public void ResetTheGames()
     {
-        SceneManager.LoadScene("level 1");
+        SceneManager.LoadScene("Start Screen");
     }
 }

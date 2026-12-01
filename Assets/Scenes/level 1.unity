@@ -309,8 +309,8 @@ Transform:
   m_GameObject: {fileID: 367638770}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 540.1604, y: 58.5541, z: 0}
-  m_LocalScale: {x: 198.62183, y: 10.961913, z: 18.844152}
+  m_LocalPosition: {x: 494.6628, y: 58.5541, z: 0}
+  m_LocalScale: {x: 204.55673, y: 10.961913, z: 18.844152}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1021,7 +1021,7 @@ Transform:
   m_GameObject: {fileID: 1353681600}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 143.2, y: -13.1, z: 0}
+  m_LocalPosition: {x: -901, y: -14.9, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1128,7 +1128,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Playground.Movement.Jump
   rigidbody2D: {fileID: 0}
   key: 1
-  jumpStrength: 70
+  jumpStrength: 80
   groundTag: Ground
   checkGround: 1
   canJump: 1
@@ -1212,7 +1212,7 @@ AudioSource:
   SpatializePostEffects: 0
   Priority: 100
   DopplerLevel: 1
-  MinDistance: 1.2433405
+  MinDistance: 1.5068359
   MaxDistance: 1388.3625
   Pan2D: 0
   rolloffMode: 0
@@ -1596,7 +1596,7 @@ BoxCollider2D:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 1, y: 1}
-    newSize: {x: 35.50833, y: 4.875172}
+    newSize: {x: 36.50121, y: 4.875172}
     adaptiveTilingThreshold: 0.5
     drawMode: 2
     adaptiveTiling: 0
@@ -1657,7 +1657,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 35.50833, y: 4.875172}
+  m_Size: {x: 36.50121, y: 4.875172}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1672,7 +1672,7 @@ Transform:
   m_GameObject: {fileID: 1932662473}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 540.1766, y: -43.0663, z: 0}
+  m_LocalPosition: {x: 497.3356, y: -43.0663, z: 0}
   m_LocalScale: {x: 86.296425, y: 8.400733, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1778,7 +1778,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 351.47418, y: 8.643807}
+  m_Size: {x: 362.45447, y: 8.643807}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1793,7 +1793,7 @@ Transform:
   m_GameObject: {fileID: 1978920283}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 538.0343, y: -36.3412, z: 0}
+  m_LocalPosition: {x: 490.5444, y: -36.3412, z: 0}
   m_LocalScale: {x: 8.6500225, y: 3.0393615, z: 3.0393615}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1838,7 +1838,7 @@ BoxCollider2D:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 15.36, y: 15.36}
-    newSize: {x: 351.47418, y: 8.643807}
+    newSize: {x: 362.45447, y: 8.643807}
     adaptiveTilingThreshold: 0.5
     drawMode: 2
     adaptiveTiling: 0
