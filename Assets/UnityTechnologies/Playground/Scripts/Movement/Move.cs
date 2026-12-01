@@ -12,18 +12,20 @@ namespace Playground.Movement
 
         [Header("Input keys")] public Enums.KeyGroups typeOfControl = Enums.KeyGroups.ArrowKeys;
 
-        [Header("Movement")] [Tooltip("Speed of movement.")]
+        [Header("Movement")]
+        [Tooltip("Speed of movement.")]
         public float speed = 5f;
 
         public Enums.MovementType movementType = Enums.MovementType.AllDirections;
 
-        [Header("Orientation")] [Tooltip("Whether to orient to a certain direction when moving.")]
+        [Header("Orientation")]
+        [Tooltip("Whether to orient to a certain direction when moving.")]
         public bool orientToDirection;
 
         [Tooltip("The direction to face while moving.")]
         public Enums.Directions lookAxis = Enums.Directions.Up;
 
-        private float moveHorizontal;
+        public float moveHorizontal;
 
         private Vector2 movementInput, cachedDirection;
         private float moveVertical;

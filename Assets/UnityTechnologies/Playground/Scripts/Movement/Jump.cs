@@ -23,7 +23,9 @@ namespace Playground.Movement
         //if not, the player can jump even while in the air
         public bool checkGround = true;
 
-        private bool canJump = true;
+        public bool canJump = true;
+
+        public bool isJumping = false;
 
         // Read the input from the player
         private void Update()
@@ -34,6 +36,7 @@ namespace Playground.Movement
                 // Apply an instantaneous upwards force
                 rigidbody2D.AddForce(Vector2.up * jumpStrength, ForceMode2D.Impulse);
                 canJump = !checkGround;
+                isJumping = true;
             }
         }
 
@@ -41,6 +44,7 @@ namespace Playground.Movement
         {
             if (checkGround
                 && collisionData.gameObject.CompareTag(groundTag))
+                isJumping = false;
                 canJump = true;
         }
     }

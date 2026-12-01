@@ -206,8 +206,8 @@ Transform:
   m_GameObject: {fileID: 367638770}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 534.5488, y: 37.6675, z: 0}
-  m_LocalScale: {x: 103.98891, y: 8.24204, z: 18.844152}
+  m_LocalPosition: {x: 540.1604, y: 37.6675, z: 0}
+  m_LocalScale: {x: 198.62183, y: 8.24204, z: 18.844152}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -530,6 +530,7 @@ GameObject:
   - component: {fileID: 1353681607}
   - component: {fileID: 1353681606}
   - component: {fileID: 1353681608}
+  - component: {fileID: 1353681609}
   m_Layer: 0
   m_Name: pigeon
   m_TagString: Player
@@ -646,7 +647,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1.5
+  m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 3
@@ -735,9 +736,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Playground.Movement.Jump
   rigidbody2D: {fileID: 0}
   key: 1
-  jumpStrength: 60
+  jumpStrength: 70
   groundTag: Ground
   checkGround: 1
+  canJump: 1
+  isJumping: 0
 --- !u!114 &1353681608
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -752,10 +755,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Playground.Movement.Move
   rigidbody2D: {fileID: 0}
   typeOfControl: 0
-  speed: 1.55
+  speed: 5
   movementType: 1
   orientToDirection: 1
   lookAxis: 1
+  moveHorizontal: 0
+--- !u!114 &1353681609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1353681600}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1585db2f1375ef4da862a3d79b314db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
 --- !u!1 &1932662473
 GameObject:
   m_ObjectHideFlags: 0
@@ -809,7 +825,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.25816172}
+  m_Offset: {x: -0.013349533, y: 0.5676049}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -819,7 +835,7 @@ BoxCollider2D:
     drawMode: 2
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 10, y: 2.0532994}
+  m_Size: {x: 35.266926, y: 3.7048328}
   m_EdgeRadius: 0
 --- !u!212 &1932662475
 SpriteRenderer:
@@ -996,7 +1012,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 184.95442, y: 8.643807}
+  m_Size: {x: 351.47418, y: 8.643807}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1011,7 +1027,7 @@ Transform:
   m_GameObject: {fileID: 1978920283}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 536.3665, y: -36.3412, z: 0}
+  m_LocalPosition: {x: 538.0343, y: -36.3412, z: 0}
   m_LocalScale: {x: 8.6500225, y: 3.0393615, z: 3.0393615}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1051,17 +1067,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.000005722046, y: 0.0000009536743}
+  m_Offset: {x: 21.189583, y: 0.0000009536743}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 15.36, y: 15.36}
-    newSize: {x: 184.95442, y: 8.643807}
+    newSize: {x: 351.47418, y: 8.643807}
     adaptiveTilingThreshold: 0.5
     drawMode: 2
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 101.586075, y: 10.534731}
+  m_Size: {x: 393.61066, y: 10.534731}
   m_EdgeRadius: 0
 --- !u!50 &1978920287
 Rigidbody2D:

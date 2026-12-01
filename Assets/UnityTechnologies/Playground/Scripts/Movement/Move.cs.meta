@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: d926fec57fb4c411a912d607e2822370
+AssetOrigin:
+  serializedVersion: 1
+  productId: 109917
+  packageName: Learn Playground | Beginner Project
+  packageVersion: 1.8.1
+  assetPath: Assets/UnityTechnologies/Playground/Scripts/Movement/Move.cs
+  uploadId: 1039700
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
@@ -9,10 +16,3 @@ MonoImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 109917
-  packageName: Learn Playground | Beginner Project
-  packageVersion: 1.8.1
-  assetPath: Assets/UnityTechnologies/Playground/Scripts/Movement/Move.cs
-  uploadId: 1039700
