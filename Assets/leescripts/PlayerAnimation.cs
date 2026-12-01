@@ -19,17 +19,6 @@ public class PlayerAnimation : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        // If Move's movement in horizontal is non-zero, turn the isRunning parametr on
-        // Otherwise, turn the isRunning parametr off
-        if (move.moveHorizontal != 0f)
-        {
-            animator.SetBool("isRunning", true);
-        }
-        else
-        {
-            animator.SetBool("isRunning", false);
-        }
-
         // If Jump's canJump is true, turn the isJumping parametr on
         // Otherwise, turn the isJumping parametr off
         if (jump.canJump)
