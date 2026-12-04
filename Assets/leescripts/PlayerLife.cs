@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -5,6 +6,8 @@ public class PlayerLife : MonoBehaviour
 {
     private Rigidbody2D rb;
     private Animator anim;
+
+    public float reloadDelay = 3.0f;
 
     [SerializeField] private AudioSource explosionSoundEffect;
 
@@ -18,7 +21,8 @@ public class PlayerLife : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Enemy"))
         {
-            Die();
+            //Die();
+            StartCoroutine(HandleCollisionAfterDelay(reloadDelay));
         }
     }
 
@@ -33,5 +37,13 @@ public class PlayerLife : MonoBehaviour
     private void RestartLevel()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
+    private IEnumerator HandleCollisionAfterDelay(float delay){
+        explosionSoundEffect.Play();
+        rb.bodyType = RigidbodyType2D.Static;
+        anim.SetTrigger("isJumping");
+        yield return new WaitForSeconds(delay);
+        RestartLevel();
     }
 }

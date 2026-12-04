@@ -1610,7 +1610,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2844171547a7c744898409a18d78b11e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerLife
-  explosionSoundEffect: {fileID: 0}
+  reloadDelay: 1
+  explosionSoundEffect: {fileID: 1353681612}
 --- !u!1 &1542125867
 GameObject:
   m_ObjectHideFlags: 0
@@ -1858,9 +1859,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1542125867}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5be7453294b774ada85b8fb66a9e3acb, type: 3}
+  m_Script: {fileID: 11500000, guid: 425876f2b7322064f814a476624d3e1c, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: '::'
+  m_EditorClassIdentifier: Assembly-CSharp::exit
 --- !u!1 &1932662473
 GameObject:
   m_ObjectHideFlags: 0
@@ -2208,6 +2209,7 @@ GameObject:
   - component: {fileID: 2047003842}
   - component: {fileID: 2047003841}
   - component: {fileID: 2047003840}
+  - component: {fileID: 2047003846}
   m_Layer: 0
   m_Name: train (1)
   m_TagString: Enemy
@@ -2381,6 +2383,26 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2047003846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2047003839}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdab9334f9a2a4efe8c019b5d37595cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Playground.Conditions.ConditionCollision
+  actions: []
+  useCustomActions: 0
+  customActions:
+    m_PersistentCalls:
+      m_Calls: []
+  happenOnlyOnce: 1
+  filterByTag: 1
+  filterTag: Player
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
