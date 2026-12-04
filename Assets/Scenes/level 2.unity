@@ -1685,6 +1685,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2844171547a7c744898409a18d78b11e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerLife
+  reloadDelay: 3
   explosionSoundEffect: {fileID: 1353681612}
 --- !u!114 &1353681611
 MonoBehaviour:
@@ -1809,8 +1810,6 @@ GameObject:
   - component: {fileID: 1542125868}
   - component: {fileID: 1542125872}
   - component: {fileID: 1542125871}
-  - component: {fileID: 1542125870}
-  - component: {fileID: 1542125873}
   - component: {fileID: 1542125875}
   - component: {fileID: 1542125874}
   m_Layer: 0
@@ -1895,18 +1894,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1542125870
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1542125867}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 425876f2b7322064f814a476624d3e1c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
 --- !u!82 &1542125871
 AudioSource:
   m_ObjectHideFlags: 0
@@ -2050,18 +2037,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 8.57, y: 12.68}
   m_EdgeRadius: 0
---- !u!114 &1542125873
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1542125867}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2eeeb5d72d1c94738aa74390676f84e8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
 --- !u!114 &1542125874
 MonoBehaviour:
   m_ObjectHideFlags: 0
