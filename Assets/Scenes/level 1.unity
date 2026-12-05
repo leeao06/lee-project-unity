@@ -1039,10 +1039,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1.1
+  m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1.6
+  m_GravityScale: 10
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1112,7 +1112,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7b20f61da3a383b48a1526e688521774, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BetterJump
-  _fallMulti: 2
+  _fallMulti: 17
   _lowJumpMulti: 3
 --- !u!114 &1353681607
 MonoBehaviour:
@@ -1128,7 +1128,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Playground.Movement.Jump
   rigidbody2D: {fileID: 0}
   key: 1
-  jumpStrength: 90
+  jumpStrength: 130
   groundTag: Ground
   checkGround: 1
   canJump: 1
@@ -1147,7 +1147,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Playground.Movement.Move
   rigidbody2D: {fileID: 0}
   typeOfControl: 0
-  speed: 1.5
+  speed: 3
   movementType: 1
   orientToDirection: 1
   lookAxis: 1
@@ -1176,6 +1176,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2844171547a7c744898409a18d78b11e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerLife
+  reloadDelay: 2
   explosionSoundEffect: {fileID: 1353681612}
 --- !u!114 &1353681611
 MonoBehaviour:
@@ -1189,7 +1190,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4770f1bfb16de1a48afbeb397159becd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlyBehavior
-  _velocity: 7
+  _velocity: 20
   _rotationSpeed: 20
 --- !u!82 &1353681612
 AudioSource:
