@@ -1128,7 +1128,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Playground.Movement.Jump
   rigidbody2D: {fileID: 0}
   key: 1
-  jumpStrength: 130
+  jumpStrength: 140
   groundTag: Ground
   checkGround: 1
   canJump: 1
