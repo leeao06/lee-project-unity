@@ -1551,7 +1551,7 @@ Rigidbody2D:
   m_Mass: 1.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 2
+  m_GravityScale: 3
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1621,8 +1621,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7b20f61da3a383b48a1526e688521774, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BetterJump
-  _fallMulti: 17
-  _lowJumpMulti: 3
+  _fallMulti: 16
+  _lowJumpMulti: 2
 --- !u!114 &1353681607
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1656,7 +1656,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Playground.Movement.Move
   rigidbody2D: {fileID: 0}
   typeOfControl: 0
-  speed: 2
+  speed: 3.5
   movementType: 1
   orientToDirection: 1
   lookAxis: 1
